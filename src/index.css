@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+
+:root {
+  font-family: 'Crimson Text', serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #2c1810;
+  /* Dark brown for text */
+  background-color: #1a1a1a;
+  /* Dark background for the room */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-image: radial-gradient(circle at center, #2a2a2a 0%, #000000 100%);
+  overflow: hidden;
+}
+
+@font-face {
+  font-family: 'Pothana2000';
+  src: url('./assets/pothana-2000.ttf') format('truetype');
+}
+
+.font-handwriting {
+  font-family: 'Pothana2000', 'Dancing Script', 'Noto Serif Telugu', cursive, serif;
+}
+
+.font-inkfree {
+  font-family: 'Ink Free', 'Comic Sans MS', cursive !important;
+}
+
+.diary-paper {
+  background-color: #fdfbf7;
+  background-image: linear-gradient(#e3dac9 1px, transparent 1px);
+  background-size: 100% 2rem;
+  /* Line height match */
+  line-height: 2rem;
+}
