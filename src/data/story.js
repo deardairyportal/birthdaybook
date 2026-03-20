@@ -196,7 +196,15 @@ export const storyChapters = [
         title: "March",
         titleSize: "text-xl md:text-2xl",
         titleFont: "font-serif",
-        text: "Thank you so much to your parents,\nbecause they are the reason you came into this world.\n\nAnd thank you to you —\nfor never letting me feel low,\nfor giving me hope in life,\nfor making me smile,\nand for helping me move closer to my goals.\n\nWishing you many more happy returns of the day.\nHappy Birthday!\nMay you always stay happy and blessed.",
+        text: "2 yrs back nuvvu yevaro teliyadu\n1 yr back oka manchi frd\nEppudu future\n\nYenduku parichayam ayyamo teliyadhu\nYela. Daggara ayyamo teliyadhu\nVidichi undaleemu ani matram telusu\n\nNa birth day naaku yeppudu special kaadhu\nasalu birthday ne special kaadhu . but ne birthday me parents ki special cause they achived you.",
+        image: Chapter12b,
+        date: "March 2026",
+        fontClass: "font-inkfree",
+        textSize: "text-sm md:text-[14px] leading-snug"
+    },
+    {
+        id: 23,
+        text: "\"Thank you so much to your parents,\ncause they are the reason you came into this world.\n\nAnd thank you to you \nfor never letting me feel low,\nfor giving me hope in life,\nfor making me smile,\nand for helping me move closer to my goals.\n\nWishing you many more happy returns of the day.\nHappy Birthday!\nAlways keep smiling stay strong and be happy.\"",
         image: Chapter12b,
         date: "March 2026",
         fontClass: "font-inkfree",
@@ -206,9 +214,9 @@ export const storyChapters = [
 
 export const birthdayMessage = {
     header: "HAPPY BIRTHDAY!",
-    subtext: "Wishing you the most amazing day filled with love and laughter! 🎂🎈",
-    giftText1: "Click here for your first gift",
+    subtext: "Again wishing you the most amazing year filled with love and laughter! 🎂🎈",
+    giftText1: "Edhi neeke - first gift",
     giftLink1: import.meta.env.VITE_GIFT_LINK_1 || "http://localhost:5174/",
-    giftText2: "Click here for your second gift",
+    giftText2: "Edhi  kuda neeke - second gift",
     giftLink2: import.meta.env.VITE_GIFT_LINK_2 || "http://localhost:5175/"
 };
